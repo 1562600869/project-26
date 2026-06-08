@@ -1,0 +1,227 @@
+/* ─── IPInfoCard Styles ─────────────────────────────────────────────────── */
+
+.ip-card {
+  max-width: 520px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    Oxygen, Ubuntu, Cantarell, sans-serif;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.ip-card__title {
+  margin: 0 0 1rem;
+  font-size: 1.35rem;
+  color: #1a1a2e;
+}
+
+/* ── Form ── */
+.ip-card__form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.ip-card__input {
+  flex: 1 1 100%;
+  padding: 0.6rem 0.8rem;
+  font-size: 0.95rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.ip-card__input:focus {
+  border-color: #4361ee;
+  box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.15);
+}
+.ip-card__input:disabled {
+  background: #f5f5f5;
+}
+
+.ip-card__actions {
+  display: flex;
+  gap: 0.5rem;
+  flex: 1 1 100%;
+}
+
+.ip-card__btn {
+  padding: 0.55rem 1.2rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+}
+.ip-card__btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ip-card__btn--primary {
+  background: #4361ee;
+  color: #fff;
+}
+.ip-card__btn--primary:hover:not(:disabled) {
+  background: #3a56d4;
+}
+
+.ip-card__btn--secondary {
+  background: #e9ecef;
+  color: #333;
+}
+.ip-card__btn--secondary:hover:not(:disabled) {
+  background: #dee2e6;
+}
+
+/* ── Hint ── */
+.ip-card__hint {
+  margin: 1rem 0 0;
+  font-size: 0.88rem;
+  color: #666;
+}
+
+/* ── Loading ── */
+.ip-card__loading {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  color: #4361ee;
+  font-size: 0.92rem;
+}
+
+.ip-card__spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2.5px solid #4361ee;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: ip-spin 0.7s linear infinite;
+}
+@keyframes ip-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ── Alerts ── */
+.ip-card__alert {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+.ip-card__alert strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.92rem;
+}
+.ip-card__alert p {
+  margin: 0;
+}
+
+.ip-card__alert--invalid {
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  color: #664d03;
+}
+
+.ip-card__alert--rate {
+  background: #f8d7da;
+  border: 1px solid #f5c2c7;
+  color: #842029;
+}
+
+.ip-card__alert--error {
+  background: #f8d7da;
+  border: 1px solid #f5c2c7;
+  color: #842029;
+}
+
+/* ── Result ── */
+.ip-card__result {
+  margin-top: 1.25rem;
+}
+
+.ip-card__result-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.ip-card__flag {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.ip-card__result-title {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #1a1a2e;
+  word-break: break-all;
+}
+
+.ip-card__result-subtitle {
+  margin: 0.15rem 0 0;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* ── Badges ── */
+.ip-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.ip-card__badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 999px;
+  background: #e8eaff;
+  color: #4361ee;
+}
+
+/* ── Details table ── */
+.ip-card__details {
+  display: grid;
+  grid-template-columns: minmax(100px, auto) 1fr;
+  gap: 0.35rem 0.75rem;
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.ip-card__details dt {
+  font-weight: 600;
+  color: #555;
+}
+.ip-card__details dd {
+  margin: 0;
+  color: #222;
+  word-break: break-word;
+}
+
+/* ── Map link ── */
+.ip-card__map-link {
+  margin-top: 0.75rem;
+  text-align: right;
+}
+.ip-card__map-link a {
+  font-size: 0.85rem;
+  color: #4361ee;
+  text-decoration: none;
+}
+.ip-card__map-link a:hover {
+  text-decoration: underline;
+}
